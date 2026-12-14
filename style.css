@@ -106,7 +106,7 @@ textarea:focus-visible,
   padding: 6rem 0 5.5rem;
   background:
     linear-gradient(rgba(59, 10, 26, 0.82), rgba(59, 10, 26, 0.82)),
-    url("assets/mealplan.jpg") center / cover no-repeat;
+    url("mealplan.jpg") center / cover no-repeat;
 }
 
 .hero-copy {
